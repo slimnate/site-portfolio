@@ -76,7 +76,7 @@
 					<a
 						href={link.url}
 						target="_blank"
-						title="Source Code"
+						title={link.label}
 						class="text-platinum opacity-50 transition-all duration-500 group-hover:opacity-100"
 					>
 						<svg
@@ -85,6 +85,7 @@
 							fill="none"
 							xmlns="http://www.w3.org/2000/svg"
 						>
+							<title>{link.label}</title>
 							<path
 								d="M7 8L3 11.6923L7 16M17 8L21 11.6923L17 16M14 4L10 20"
 								stroke="currentColor"

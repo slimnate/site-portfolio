@@ -2,6 +2,7 @@ import type { Project } from '$lib/components/ProjectCard.types';
 
 /**
  * Spotlite Studios
+ * Dragonwilds Toolkit
  * Renvintory
  * Sincerely, Selfcare
  * KC Fairway Bodyworks
@@ -31,6 +32,31 @@ export const projects: Project[] = [
 				type: 'github',
 				url: 'https://github.com/slimnate/spotlite-studios',
 				label: 'Source Code'
+			}
+		]
+	},
+	{
+		name: 'Dragonwilds Toolkit',
+		description:
+			'Unofficial Windows save editor for RuneScape: Dragonwilds, covering character stats, inventory, skills, spells, and world saves, with a site for the map and download.',
+		url: 'https://dragonwildstoolkit.com/',
+		image: '/img/dragonwilds-1280x720.png',
+		skills: ['react', 'ts', 'tauri'],
+		links: [
+			{
+				type: 'website',
+				url: 'https://dragonwildstoolkit.com/',
+				label: 'Website'
+			},
+			{
+				type: 'github',
+				url: 'https://github.com/slimnate/dragonwilds-toolkit',
+				label: 'App source'
+			},
+			{
+				type: 'github',
+				url: 'https://github.com/slimnate/site-dragonwilds-toolkit',
+				label: 'Site source'
 			}
 		]
 	},
@@ -82,7 +108,7 @@ export const projects: Project[] = [
 	{
 		name: 'Renvintory',
 		description:
-			'Web application designed to track inventory and sales for bars at the Kansas City Renaissance Festival.',
+			'Inventory app for Kansas City Renaissance Festival bars that tracks opening and closing counts, spills and intake by container size, and end-of-shift sales reports.',
 		url: 'https://renvintory.netlify.app/',
 		image: '/img/renvintory-1280x720.png',
 		skills: ['svelte', 'tailwind', 'ts', 'convex', 'netlify'],

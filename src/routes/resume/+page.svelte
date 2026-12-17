@@ -120,6 +120,12 @@
 		{ skill: 'npm', name: 'npm' }
 	];
 
+	const project_dragonwildsTech = [
+		{ skill: 'react', name: 'React' },
+		{ skill: 'ts', name: 'TypeScript' },
+		{ skill: 'tauri', name: 'Tauri' }
+	];
+
 	const project_keeperTech = [
 		{ skill: 'react', name: 'React' },
 		{ skill: 'electron', name: 'Electron' },
@@ -532,6 +538,22 @@
 		<div class="mt-4 space-y-4">
 			<div class="rounded-3xl border-2 border-platinum/20 bg-midnight-500/15 p-6 sm:p-8">
 				<h4 class="text-lg font-bold text-midnight-400">
+					<BounceLink href="https://dragonwildstoolkit.com/">Dragonwilds Toolkit</BounceLink>
+				</h4>
+				<p
+					class="mt-2 text-sm/6 leading-snug text-platinum drop-shadow-md drop-shadow-midnight-900 md:leading-normal"
+				>
+					Unofficial Windows save editor for RuneScape: Dragonwilds. Edit character stats, inventory,
+					skills, spells, and world saves.
+				</p>
+				<div class="mt-4 flex flex-wrap gap-3">
+					{#each project_dragonwildsTech as tech}
+						<SkillIcon skill={tech.skill} name={tech.name} size={32} />
+					{/each}
+				</div>
+			</div>
+			<div class="rounded-3xl border-2 border-platinum/20 bg-midnight-500/15 p-6 sm:p-8">
+				<h4 class="text-lg font-bold text-midnight-400">
 					<BounceLink href="https://github.com/slimnate/skill-progress">Skill-progress</BounceLink>
 				</h4>
 				<p
@@ -568,8 +590,8 @@
 				<p
 					class="mt-2 text-sm/6 leading-snug text-platinum drop-shadow-md drop-shadow-midnight-900 md:leading-normal"
 				>
-					Inventory tracking app for bartenders at KC Renaissance Festival. Track open/close
-					inventory, and EOD reports.
+					Inventory app for bartenders at the KC Renaissance Festival. Tracks opening and closing
+					counts, spills and intake, and end-of-shift sales reports.
 				</p>
 				<div class="mt-4 flex flex-wrap gap-3">
 					{#each project_renvintoryTech as tech}
