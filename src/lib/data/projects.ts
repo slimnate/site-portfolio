@@ -77,11 +77,6 @@ export const projects: Project[] = [
 				type: 'blog',
 				url: 'https://slimnate.net/software/2026/02/02/skill-progress',
 				label: 'Blog Post'
-			},
-			{
-				type: 'npm',
-				url: 'https://www.npmjs.com/package/skill-progress',
-				label: 'NPM'
 			}
 		]
 	},
