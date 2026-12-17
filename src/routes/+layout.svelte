@@ -10,11 +10,15 @@
 	let { children } = $props();
 
 	const url = page.url.pathname;
+	const title = url === '/resume' ? 'Resumé | Nathan Hoyt' : 'Portfolio | Nathan Hoyt';
 
 	$inspect(url);
 </script>
 
-<svelte:head><link rel="icon" href={favicon} /></svelte:head>
+<svelte:head>
+	<title>{title}</title>
+	<link rel="icon" href={favicon} />
+</svelte:head>
 
 <div
 	class="flex min-h-screen min-w-full flex-col bg-[radial-gradient(ellipse_at_bottom,var(--color-midnight-700)_0%,var(--color-midnight-900)_100%)]"
