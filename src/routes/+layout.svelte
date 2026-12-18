@@ -9,10 +9,8 @@
 
 	let { children } = $props();
 
-	const url = page.url.pathname;
-	const title = url === '/resume' ? 'Resumé | Nathan Hoyt' : 'Portfolio | Nathan Hoyt';
-
-	$inspect(url);
+	const url = $derived(page.url.pathname);
+	const title = $derived(url === '/resume' ? 'Resumé | Nathan Hoyt' : 'Portfolio | Nathan Hoyt');
 </script>
 
 <svelte:head>
