@@ -7,18 +7,6 @@
 	let { skill, level, imageUrl, size, classes, style, startColor, endColor, name }: SkillIconProps =
 		$props();
 
-	function levelToString(level: number): string {
-		return level === 1
-			? 'Beginner'
-			: level === 2
-				? 'Intermediate'
-				: level === 3
-					? 'Advanced'
-					: level === 4
-						? 'Expert'
-						: 'Master';
-	}
-
 	const progressUrl = $derived.by(() => {
 		const url = new URL('https://skillprogress.dev/progress');
 
@@ -51,7 +39,7 @@
 		return url.toString();
 	});
 
-	const titleText = $derived(`${name ? name : skill} ${level ? `- ${levelToString(level)}` : ''}`);
+	const titleText = $derived(name ? name : skill);
 	const levelFactor = $derived(level ? level / 5 : 3);
 
 	let iconEl: HTMLImageElement | null = null;
